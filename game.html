@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guess The Number</title>
+  <link rel="stylesheet" href="game.css"/>
+
+</head>
+<body class="body">
+  <div class="container">
+    <h1>Guess any number from 1 - 100</h1>
+    <p id="lives">Lives Left:10</p>
+    <input type="number" id="guessInput" min="1" max="100" style="padding: 10px; font-size: 16px; border-radius: 6px;" />
+    <br><br>
+    <button class="button" onclick="checkGuess()" id="submitBtn">check</button>
+    <br><br>
+    <p id="result"></p>
+    <button class="button" onclick="resetGame()" id="playAgainBtn" style="display: none;">retry</button>
+  </div>
+   <Script src="index.js"></Script>
+</body>
+</html>
